@@ -1,6 +1,8 @@
-## el lenguaje binario HormigasAIS 
+# el lenguaje binario HormigasAIS
 
-sirve como un sistema de metadatos que permite la identificación, validación y gestión de recursos. La reducción del 20% de la carga de gráficos y dependencias de HTML se logra evitando la necesidad de cargar esas dependencias de forma tradicional, ya que el lenguaje HormigasAIS se encarga de la validación y gestión de recursos de forma anticipada.
+![License: BLHAL](https://img.shields.io/badge/license-BLHAL-blue.svg)
+
+Sirve como un sistema de metadatos que permite la identificación, validación y gestión de recursos. La reducción del 20% de la carga de gráficos y dependencias de HTML se logra evitando la necesidad de cargar esas dependencias de forma tradicional, ya que el lenguaje HormigasAIS se encarga de la validación y gestión de recursos de forma anticipada.
 
 ---
 
