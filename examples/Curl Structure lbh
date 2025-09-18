@@ -1,0 +1,5 @@
+curl -X "<URL_DEL_ENDPOINT>" 
+-H "Content-Type: application/json" 
+-d '<CUERPO_JSON>'
+
+Explicación: -> Tipo de petición HTTP (GET, POST, PUT, DELETE, etc.) <URL_DEL_ENDPOINT> -> URL completa del endpoint a consultar -H "Content-Type: application/json" -> Indica que los datos enviados están en JSON <CUERPO_JSON> -> Datos en formato JSON que se envían al endpoint 
