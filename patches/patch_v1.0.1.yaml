@@ -1,0 +1,20 @@
+# ----------------------- # Parche YAML .HORMIGASAIS # -----------------------
+properties:
+  @owner-cristhiam-quinonez
+resources:
+  - resource: GitHub.Thrumanshow
+    directives:
+      description: "Adjuntar recursos binarios con código LBH"
+      type: collaborator
+  - resource: HormigasAIS.Core
+    directives:
+      description: "Núcleo de parches y lógica binaria LBH"
+      type: library
+settings:
+  version: 1.0.0
+  compatible_with: [Python, JavaScript, NodeJS]
+  binary_language_handling: true
+examples:
+  - name: Archivo binario LBH
+    file: 02091401180915.png
+    description: "Imagen representando la palabra BINARIO en LBH"
