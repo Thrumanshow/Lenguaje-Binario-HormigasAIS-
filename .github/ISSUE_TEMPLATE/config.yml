@@ -1,0 +1,47 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Soporte HormigasAIS
+    url: https://github.com/Thrumanshow/Lenguaje-Binario-HormigasAIS-/blob/main/SUPPORT.md
+    about: "Antes de crear un issue, revisa nuestra guía de soporte para resolver dudas comunes."
+
+issue_template:
+  - name: Reporte de Bug 🐞
+    about: "Usa esta plantilla para reportar errores en scripts, validaciones o el lenguaje binario LBH."
+    title: "[BUG] "
+    labels: ["bug"]
+    body:
+      - type: markdown
+        attributes:
+          value: |
+            **Descripción del error**
+            - Qué ocurrió:
+            - Pasos para reproducir:
+            - Resultado esperado:
+            - Resultado real:
+
+  - name: Solicitud de Funcionalidad ✨
+    about: "Proponer nuevas funciones o mejoras para LBH."
+    title: "[FEATURE] "
+    labels: ["feature request"]
+    body:
+      - type: markdown
+        attributes:
+          value: |
+            **Nueva funcionalidad**
+            - Qué se desea:
+            - Justificación / Beneficio:
+            - Ejemplo de uso (opcional):
+
+  - name: Solicitud de Soporte 🛠️
+    about: "Abrir un ticket de soporte si tienes dudas sobre el uso de LBH o validaciones."
+    title: "[SUPPORT] "
+    labels: ["support"]
+    body:
+      - type: markdown
+        attributes:
+          value: |
+            **Detalle del soporte requerido**
+            - Usuario:
+            - Sistema / Entorno:
+            - Duda o problema específico:
+            - Archivos o logs adjuntos (opcional):
