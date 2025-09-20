@@ -6,9 +6,7 @@ Este directorio contiene los **activos e imágenes optimizadas** del proyecto **
 
 ## Imagen principal
 
-<p align="center">
-  <img src="./assets/hormigasais_logo_opt.jpg" width="300" height="450" alt="Logo HormigasAIS" style="border-radius: 15px; border: 2px solid #0077ff;" />
-</p>
+[  <img src="./assets/hormigasais_logo_opt.jpg" width="300" height="450" alt="Logo HormigasAIS" />](https://github.com/Thrumanshow/Lenguaje-Binario-HormigasAIS-/blob/1d5829ecb8c85b950b46419834bc6353c2984bd8/hormigasais_logo.png)
 
 - Imagen optimizada y validada usando el **Lenguaje Binario HormigasAIS**.  
 - Tamaño actual: 408 KB (optimizada con `optimizador.py`).  
