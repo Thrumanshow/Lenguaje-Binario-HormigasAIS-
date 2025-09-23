@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejemplo Lenguaje Binario HormigasAIS</title>
+  <script src="../barrera.js"></script>
+</head>
+<body>
+  <h1>Lenguaje Binario HormigasAIS - Ejemplo con barrera.js</h1>
+
+  <!-- Imagen con identificador validado por HormigasAIS -->
+  <img id="imagen-validada"
+       data-lbh-id="1205140721011005-02091401180915-08151813090701190109"
+       alt="Imagen validada con HormigasAIS"
+       style="display:none;" />
+
+  <p id="estado-carga">Validando recurso...</p>
+
+  <script>
+    // Simulación del uso de barrera.js
+    document.addEventListener("DOMContentLoaded", () => {
+      const img = document.getElementById("imagen-validada");
+      const estado = document.getElementById("estado-carga");
+
+      // Validación anticipada mediante barrera.js
+      if (typeof Barrera !== "undefined" && Barrera.validar(img.dataset.lbhId)) {
+        img.src = "../hormigasais_logo.png"; // Imagen cargada solo si pasa validación
+        img.style.display = "block";
+        estado.textContent = "✅ Imagen validada y cargada con éxito.";
+      } else {
+        estado.textContent = "❌ Recurso no válido según HormigasAIS.";
+      }
+    });
+  </script>
+</body>
+</html>
