@@ -38,7 +38,6 @@ Archivos de demostración visual:
 
 ---
 
-
 ## 📊 Visualización 
 Visualización y estructura:
 
@@ -48,10 +47,12 @@ Visualización y estructura:
 
 ---
 
-##  ✅ Ejecución esperada 
+## ✅ Ejecución esperada 
 Ejemplos:
 * `Ejemplo 1` → (Error estándar): ❌ Error real detectado. 
 
 * `Ejemplo 2` → (Error híbrido con Lenguaje-Binario-HormigasAIS): ✅ Éxito anticipado.
-​<!-- end list -->
 
+---
+
+​<!-- end list -->
