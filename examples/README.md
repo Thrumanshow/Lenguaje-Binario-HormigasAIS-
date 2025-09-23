@@ -20,15 +20,15 @@ python3 validar_imagen.py
 ```
 ---
 
-## 🌐 NodeJS 
+🌐 NodeJS 
 
-```Bash
+Bash
 # Validación de imagen
 node validar_imagen.js
 
 # Validación con patch_id
 node ejemplo_validar_patchid.js
-```
+
 ---
 
 🛡️ HTML 
@@ -44,6 +44,8 @@ Archivos de demostración visual:
 • Mermaid → diagrama de flujo de validación (en sintaxis Mermaid). 
 
 • Curl Structure lbh → ejemplo de integración usando cURL. 
+
+---
 
 ✅ Ejecución esperada 
 
