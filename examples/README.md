@@ -17,12 +17,12 @@ python3 ejemplo_validar_patch.py
 
 # Validación de imagen
 python3 validar_imagen.py
-```
+
 ---
 
 🌐 NodeJS 
 
-Bash
+```bash
 # Validación de imagen
 node validar_imagen.js
 
