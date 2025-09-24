@@ -12,27 +12,28 @@ Sirve como un sistema de metadatos que permite la identificación, validación y
 
 ---
 
-graph TD
-    A[Binario clásico (C++)]
-    B[Limitado a sistemas tradicionales, compilación estricta, dependencias rígidas]
-    C[Lenguajes modernos (Python, NodeJS, JavaScript)]
-    D[Flexibilidad, ecosistemas web, scripts, automatización]
-    E[**Lenguaje Binario HormigasAIS**] 
+## flowchart TD
 
-    A --> B --> C --> D --> E 
+    A[Binario clásico (C++)]
+    B[Limitado a sistemas tradicionales, compilación estricta, dependencias rígidas]
+    C[Lenguajes modernos (Python, NodeJS, JavaScript)]
+    D[Flexibilidad, ecosistemas web, scripts, automatización]
+    E[**Lenguaje Binario HormigasAIS**]
 
-    E --> F1[Integración directa con Python, NodeJS y Web]
-    E --> F2[Validación anticipada de recursos]
-    E --> F3[Reducción autod+scriptiva de imágenes y datos]
-    E --> F4[Sistema autodescriptivo (20% menos carga)]
-    E --> F5[Compatible con servicios modernos (Stripe, GitHub, APIs)] 
+    A --> B --> C --> D --> E
 
-    E --> G[Aplicaciones actuales potenciadas por HormigasAIS] 
+    E --> F1[Integración directa con Python, NodeJS y Web]
+    E --> F2[Validación anticipada de recursos]
+    E --> F3[Reducción autod+scriptiva de imágenes y datos]
+    E --> F4[Sistema autodescriptivo (20% menos carga)]
+    E --> F5[Compatible con servicios modernos (Stripe, GitHub, APIs)]
 
-    G --> H1[Web interactiva ligera]
-    G --> H2[Automatización y scripts]
-    G --> H3[Gestión de recursos multimedia]
-    G --> H4[Monetización escalonada, licencias]
+    E --> G[Aplicaciones actuales potenciadas por HormigasAIS]
+
+    G --> H1[Web interactiva ligera]
+    G --> H2[Automatización y scripts]
+    G --> H3[Gestión de recursos multimedia]
+    G --> H4[Monetización escalonada, licencias], licencias]
 
 ---
 
