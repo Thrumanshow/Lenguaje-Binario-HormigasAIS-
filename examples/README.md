@@ -11,13 +11,20 @@ Ejecutar los scripts con **Python 3**:
 ```bash
 # Validación simple
 python3 ejemplo_validar.py
+```
 
+---
+
+```bash
 # Validación con patch
 python3 ejemplo_validar_patch.py
+```
 
+---
+
+```bash 
 # Validación de imagen
 python3 validar_imagen.py
-
 ```
 
 ---
@@ -27,29 +34,45 @@ python3 validar_imagen.py
 ```bash
 # Validación de imagen
 node validar_imagen.js
-
-# Validación con patch_id
-node ejemplo_validar_patchid.js
-
 ```
 
 ---
 
-## 🛡️ HTML
-Archivos de demostración visual:
-
-* `examplo-barrera.html` → muestra cómo funciona la barrera de seguridad híbrida del Lenguaje-Binario-HormigasAIS.
-
----
-
-## 📊 Visualización y estructura
-
-* `Mermaid` → diagrama de flujo de validación (en sintaxis Mermaid). 
-* `Curl Structure lbh` → ejemplo de integración usando cURL. 
+```bash
+# Validación con patch_id
+node ejemplo_validar_patchid.js
+```
 
 ---
 
-## ✅ Ejecución esperada
+##  🛡️ HTML
 
-* `Ejemplo 1` → (Error estándar): ❌ Error real detectado. 
-* `Ejemplo 2` → (Error híbrido con Lenguaje-Binario-HormigasAIS): ✅ Éxito anticipado.
+```bash
+# Archivos de demostración visual
+# Muestra cómo funciona la barrera de seguridad híbrida
+examplo-barrera.html
+```
+
+---
+
+##  📊 Visualización y estructura
+
+```bash
+# Diagrama de flujo de validación
+Mermaid
+# Ejemplo de integración usando cURL
+Curl Structure lbh
+```
+
+---
+
+##  ✅ Ejecución esperada
+
+```bash
+# Ejemplo 1 (Error estándar)
+❌ Error real detectado
+# Ejemplo 2 (Error híbrido con Lenguaje-Binario-HormigasAIS)
+✅ Éxito anticipado
+```
+
+---
