@@ -45,8 +45,11 @@ node ejemplo_validar_patchid.js
 
 ---
 
-### Archivos de demostración visual
-* `examplo-barrera.html` → Muestra cómo funciona la barrera de seguridad híbrida del Lenguaje-Binario-HormigasAIS.
+```bash
+# Archivos de demostración visual
+# Muestra cómo funciona la barrera de seguridad híbrida
+examplo-barrera.html
+```
 
 ---
 
