@@ -17,7 +17,9 @@ python3 ejemplo_validar_patch.py
 
 # Validación de imagen
 python3 validar_imagen.py
+
 ```
+
 ---
 
 ##  🌐 NodeJS 
@@ -28,7 +30,9 @@ node validar_imagen.js
 
 # Validación con patch_id
 node ejemplo_validar_patchid.js
+
 ```
+
 ---
 
 ## 🛡️ HTML
