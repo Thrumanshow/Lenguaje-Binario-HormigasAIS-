@@ -12,6 +12,30 @@ Sirve como un sistema de metadatos que permite la identificación, validación y
 
 ---
 
+graph TD
+    A[Binario clásico (C++)]
+    B[Limitado a sistemas tradicionales, compilación estricta, dependencias rígidas]
+    C[Lenguajes modernos (Python, NodeJS, JavaScript)]
+    D[Flexibilidad, ecosistemas web, scripts, automatización]
+    E[**Lenguaje Binario HormigasAIS**] 
+
+    A --> B --> C --> D --> E 
+
+    E --> F1[Integración directa con Python, NodeJS y Web]
+    E --> F2[Validación anticipada de recursos]
+    E --> F3[Reducción autod+scriptiva de imágenes y datos]
+    E --> F4[Sistema autodescriptivo (20% menos carga)]
+    E --> F5[Compatible con servicios modernos (Stripe, GitHub, APIs)] 
+
+    E --> G[Aplicaciones actuales potenciadas por HormigasAIS] 
+
+    G --> H1[Web interactiva ligera]
+    G --> H2[Automatización y scripts]
+    G --> H3[Gestión de recursos multimedia]
+    G --> H4[Monetización escalonada, licencias]
+
+---
+
 ## ¿Cómo fue posible? 
 
 ​El proceso describe posible porque desacoplasta el proceso de validación y carga del proceso de visualización. En lugar de que el navegador web tenga que procesar y validar todo el código HTML, CSS, JavaScript y las imágenes para luego renderizar la página, mí sistema realiza una pre-validación antes de que el navegador entre en juego. 
