@@ -35,13 +35,6 @@ Sirve como un sistema de metadatos que permite la identificación, validación y
     G --> H3[Gestión de recursos multimedia]
     G --> H4[Monetización escalonada, licencias], licencias]
 
-
----
-
-## Attach binaries by dropping them here or selecting them
-
-<img width="1024" height="1536" alt="32 38 41 49 29 34 27 43 46 46 30 63 36 42 33" src="https://raw.githubusercontent.com/Thrumanshow/Lenguaje-Binario-HormigasAIS-/refs/heads/main/raw/32%2038%2041%2049%2029%2034%2027%2043%2046%2046%2030%2063%2036%2042%2033.jpg" />
-
 ---
 
 ## ¿Cómo fue posible? 
