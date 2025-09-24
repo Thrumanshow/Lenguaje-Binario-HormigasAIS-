@@ -45,6 +45,10 @@ node ejemplo_validar_patchid.js
 
 ---
 
+##  🛡️ HTML 
+
+Archivos de demostración visual:
+
 ```bash
 # Archivos de demostración visual
 # Muestra cómo funciona la barrera de seguridad híbrida
