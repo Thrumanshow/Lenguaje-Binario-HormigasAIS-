@@ -22,7 +22,7 @@ python3 validar_imagen.py
 
 ##  🌐 NodeJS 
 
-``bash
+```bash
 # Validación de imagen
 node validar_imagen.js
 
@@ -38,21 +38,14 @@ Archivos de demostración visual:
 
 ---
 
-## 📊 Visualización 
-Visualización y estructura:
+## 📊 Visualización y estructura
 
 * `Mermaid` → diagrama de flujo de validación (en sintaxis Mermaid). 
-
 * `Curl Structure lbh` → ejemplo de integración usando cURL. 
 
 ---
 
-## ✅ Ejecución esperada 
-Ejemplos:
+## ✅ Ejecución esperada
+
 * `Ejemplo 1` → (Error estándar): ❌ Error real detectado. 
-
 * `Ejemplo 2` → (Error híbrido con Lenguaje-Binario-HormigasAIS): ✅ Éxito anticipado.
-
----
-
-​<!-- end list -->
