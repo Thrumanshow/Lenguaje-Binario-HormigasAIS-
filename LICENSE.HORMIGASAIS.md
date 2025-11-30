@@ -80,11 +80,11 @@ Copyright (c) 2025 Cristhiam Quiñonez | HormigasAIS
 
 ## 6. CONTACTO OFICIAL  
 
-- GitHub: [https://github.com/HormigasAIS](https://github.com/HormigasAIS)  
+- GitHub: [CristhiamQuinonez/Neuro-Aroma-Protocol: First Scientific Release - Neuro Aroma Protocol.](https://cristhiamquinonez.github.io/Neuro-Aroma-Protocol/)  
 
-- Correo: contacto@hormigasais.com  
+- Correo: contacto hormigasais@gmail.com  
 
-- Página web: [https://hormigasais.com](https://hormigasais.com)  
+- Página web: [https://hormigasais.com](https://zenodo.org/records/17070288)  
 
 
 
