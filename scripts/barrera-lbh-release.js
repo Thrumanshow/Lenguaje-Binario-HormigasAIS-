@@ -75,7 +75,3 @@ if (require.main === module) {
 }
 
 module.exports = BarreraLBH;
-// Validación tras escalamiento
-usuario1.validarImagen(path.join(__dirname, "examples/ejemplo-validar_imagen.png"));
-
-module.exports = BarreraLBH;
