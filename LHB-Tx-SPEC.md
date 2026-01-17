@@ -3,33 +3,28 @@
 **Compatibilidad:** LBH Core (Lenguaje-Binario-HormigasAIS)
 
 ## 1. Propósito
-Habilitar transacciones simbólicas compactas mediante caracteres estándar ({{Cn}}), eliminando la dependencia de runtimes visuales.
+LBH-Tx es una extensión semántica-operativa que permite representar transacciones simbólicas utilizando caracteres de teclado estándar ({{Cn}}). Habilita validación anticipada y contratos compactos sin depender de interfaces gráficas.
 
 ## 2. Clasificación de Caracteres ({{Cn}})
 | Grupo | Caracteres | Función |
 |-------|------------|---------|
-| A | ! @ # $ % | Intención / Activación |
-| B | ^ & * | Permisos / Poder |
-| C | ( ) [ ] { } | Encapsulación / Dominio |
-| D | < > | Dirección / Flujo |
-| E | = + - × | Operación / Transformación |
-| F | , . ; : | Separadores lógicos |
-| G | ' " | Contexto humano / voz |
-| H | ? ¿ | Consulta / Estado incierto |
-| I | @ | Identidad / Nodo |
+| **A** | ! @ # $ % | Intención / Activación |
+| **B** | ^ & * | Permisos / Poder |
+| **C** | ( ) [ ] { } | Encapsulación / Dominio |
+| **D** | < > | Dirección / Flujo |
+| **E** | = + - × | Operación / Transformación |
+| **F** | , . ; : | Separadores lógicos |
+| **G** | ' " | Contexto humano / voz |
+| **H** | ? ¿ | Consulta / Estado incierto |
+| **I** | @ | Identidad / Nodo |
 
-## 3. Tabla Semántica LBH-Tx
-- **! (INIT)**: Inicio de intención
-- **@ (ID)**: Identidad / Nodo
-- **# (HASH)**: Recurso validado
-- **> (FLOW)**: Dirección de flujo
-- **× (MUT)**: Mutación
-- **{ } (CONTRACT)**: Contrato
-
-## 4. Ejemplo Canónico
+## 3. Ejemplo Canónico Certificado
 **Cadena:** `!@#>×,@,@*#(#(;'v,*#^#<×[@*@&`
-**Traducción:** Una identidad inicia una transacción sobre un recurso validado, lo transforma, delega ejecución, eleva permisos y asegura la operación en zona protegida.
+**Traducción Humana:** Una identidad inicia una transacción sobre un recurso validado, lo transforma, delega ejecución, registra versión humana, eleva permisos, retorna con cambios y asegura la operación dentro de una zona protegida enlazada.
 
----
-## Certificación
-LBH-Tx-VALIDATED :: CLHQ (Cristhiam Leonardo Hernández Quiñonez)
+## 4. Autoría y Certificación
+Este estándar ha sido diseñado y documentado por:
+**Cristhiam Leonardo Hernández Quiñonez**
+*Ingeniero de Protocolos Inteligentes - Fundador de HormigasAIS*
+
+CERT::LBH-Tx-V1-CLHQ

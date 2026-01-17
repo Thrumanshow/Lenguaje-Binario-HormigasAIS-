@@ -6,15 +6,13 @@ Infraestructura de inteligencia distribuida y soberana basada en el principio de
 - [LHB-ASCII v1.0](./LHB-ASCII.md) - Estándar de representación binaria.
 - [LHB-Tx Specification](./LHB-Tx-SPEC.md) - Extensión de transacciones simbólicas (CLHQ).
 
-## 🧠 Filosofía LBH
-El Lenguaje Binario HormigasAIS permite una **reducción del 20% de carga** mediante la validación anticipada de recursos y la eliminación de dependencias visuales innecesarias. 
+## 👤 Propiedad Intelectual y Autoría
+Este proyecto y sus especificaciones (LHB Core y LHB-Tx) son propiedad de:
 
-> "El código solo ejecuta lo que el contrato define."
-
-## 👤 Autoría y Propiedad
-- **Fundador:** Cristhiam Leonardo Hernández Quiñonez (CLHQ)
-- **Nacionalidad:** Nicaragüense (Residente en El Salvador)
-- **Rol:** Ingeniero de Protocolos Inteligentes
+**Cristhiam Leonardo Hernández Quiñonez**
+* **Rol:** Fundador e Ingeniero de Protocolos Inteligentes.
+* **Nacionalidad:** Nicaragüense (Residente en El Salvador).
+* **Visión:** Soberanía de datos y eficiencia del 20% en computación de borde (Edge).
 
 ---
-*Certificado bajo el Protocolo LBH v1.0*
+*© 2026 HormigasAIS - Inteligencia Colaborativa con Conciencia Humana.*
