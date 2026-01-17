@@ -7,10 +7,12 @@ dentro del Lenguaje-Binario-HormigasAIS (LHB).
 ---
 
 ## Principio Fundamental
-El Lenguaje-Binario-HormigasAIS utiliza la tabla ASCII estándar (8 bits) como capa base universal.
 
-- No redefine valores.
-- Añade estructura, intención y certificación.
+El Lenguaje-Binario-HormigasAIS **utiliza la tabla ASCII estándar (8 bits)** como capa base universal.
+
+- No redefine valores
+- No rompe compatibilidad
+- Añade **estructura, intención y certificación**
 
 ---
 
