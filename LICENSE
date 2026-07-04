@@ -1,0 +1,19 @@
+# BUSINESS SOURCE LICENSE 1.1 (ADAPTED FOR HORMIGASAIS V1.2.1)
+# ESPECIFICACIÓN CORE: LENGUAJE BINARIO HORMIGASAIS (LBH/LHB)
+# ID SOBERANO: LBH-CORE-$(date +%s)-CLHQ
+
+**COPYRIGHT CONSECUTIVO © 2024-2026 INGENIERO CRISTHIAM LEONARDO HERNÁNDEZ QUIÑONEZ**
+
+## 1. PROPIEDAD DEL ESTÁNDAR
+El Lenguaje Binario HormigasAIS (LBH), incluyendo las tablas LHB-ASCII y la especificación LHB-Tx, es propiedad intelectual exclusiva del Ingeniero titular. Se define como un estándar de comunicación soberana.
+
+## 2. LICENCIA DE USO DE ESPECIFICACIÓN
+Se permite el estudio y la implementación del estándar LBH para fines educativos y de desarrollo experimental. Se PROHÍBE su uso en protocolos comerciales competitivos o sistemas M2M industriales sin la autorización firmada de CLHQ.
+
+## 3. SELLO DE AUTORÍA
+Cualquier software que implemente este lenguaje debe incluir en sus metadatos la atribución al Ingeniero Cristhiam Leonardo Hernández Quiñonez y el rastro de puntos (feromonas digitales).
+
+[🐜 LBH-CORE-STAMP]
+CREADOR: ING. CRISTHIAM LEONARDO HERNÁNDEZ QUIÑONEZ
+VERSIÓN DEL PROTOCOLO: 1.2.1
+VALIDACIÓN_ALGORITMO: $(printf "CLHQ-LBH-CORE-BINARY" | sha256sum | cut -c1-32)
