@@ -17,3 +17,34 @@ Este proyecto y sus especificaciones (LHB Core y LHB-Tx) son propiedad de:
 
 ---
 *© 2026 HormigasAIS - Inteligencia Colaborativa con Conciencia Humana.*
+
+## Relación con otros repositorios del protocolo LBH
+
+Este repositorio es la **base de publicación técnica** del protocolo LBH:
+
+- Documento principal: [`LBH_SPEC_v2.0.md`](./LBH_SPEC_v2.0.md)
+- DOI: [10.5281/zenodo.19177759](https://doi.org/10.5281/zenodo.19177759)
+- Implementaciones de referencia públicas: [lbh-sdk (Python)](https://pypi.org/project/lbh-sdk/), [lbh-sdk-js (JavaScript)](https://www.npmjs.com/package/lbh-sdk-hormigasais)
+
+La especificación documental y los **términos de reutilización con atribución obligatoria** se formalizan además en:
+
+- **[HormigasAIS/lbh-spec](https://github.com/HormigasAIS/lbh-spec)** — CC BY 4.0 con cláusulas adicionales MESENTERY License v1.0 (atribución, soberanía del protocolo, declaración ética no vinculante).
+
+| Recurso | Rol |
+|---------|-----|
+| **Este repo** (`Lenguaje-Binario-HormigasAIS-`) | Spec técnica v2.0 (estructura de paquete, TYPE_CODEs, HMAC, transporte) y rastro histórico de publicación |
+| **HormigasAIS/lbh-spec** | Spec/gobernanza documental y licencia de reutilización (CC BY 4.0 + MESENTERY v1.0) |
+| **[Ants-Legion](https://github.com/Thrumanshow/Ants-Legion)** | Vinculación y trazabilidad narrativa ↔ artefactos (etapas idea → evidencia) |
+
+Quien implemente o cite LBH debe:
+
+1. Respetar la autoría: **Cristhiam Leonardo Hernández Quiñonez (CLHQ) — HormigasAIS**
+2. Usar la atribución del marco MESENTERY cuando reutilice la especificación bajo los términos de `lbh-spec`
+3. Tratar este repo como fuente del texto técnico **LBH_SPEC v2.0** y `lbh-spec` como fuente de los **términos de licencia y atribución** de la línea documental HormigasAIS
+
+Para trazabilidad del ecosistema (entrevista, etapas, evidencia), ver [Ants-Legion](https://github.com/Thrumanshow/Ants-Legion).
+
+**Atribución sugerida (spec + gobernanza):**
+LBH Protocol — technical specification: `LBH_SPEC_v2.0` (this repository; DOI 10.5281/zenodo.19177759).
+Reuse terms: Creative Commons Attribution 4.0 International (CC BY 4.0), with additional MESENTERY License v1.0 terms — https://github.com/HormigasAIS/lbh-spec
+Author: Cristhiam Leonardo Hernández Quiñonez (CLHQ) — HormigasAIS
