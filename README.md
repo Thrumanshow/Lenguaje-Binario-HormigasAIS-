@@ -28,12 +28,12 @@ Este repositorio es la **base de publicación técnica** del protocolo LBH:
 
 La especificación documental y los **términos de reutilización con atribución obligatoria** se formalizan además en:
 
-- **[HormigasAIS/lbh-spec](https://github.com/HormigasAIS/lbh-spec)** — CC BY 4.0 con cláusulas adicionales MESENTERY License v1.0 (atribución, soberanía del protocolo, declaración ética no vinculante).
+- **[HormigasAIS/lbh-spec](https://github.com/HormigasAIS/lbh-spec)** — CC BY-NC-ND 4.0 para los documentos de la especificación (desde la licencia v2.0, 2026-11-28) más la capa de gobernanza MESENTERY License v2.0 (atribución, nombres, declaración ética no vinculante). Las versiones anteriores conservan sus términos originales.
 
 | Recurso | Rol |
 |---------|-----|
 | **Este repo** (`Lenguaje-Binario-HormigasAIS-`) | Spec técnica v2.0 (estructura de paquete, TYPE_CODEs, HMAC, transporte) y rastro histórico de publicación |
-| **HormigasAIS/lbh-spec** | Spec/gobernanza documental y licencia de reutilización (CC BY 4.0 + MESENTERY v1.0) |
+| **HormigasAIS/lbh-spec** | Spec/gobernanza documental y licencia de reutilización (CC BY-NC-ND 4.0 + MESENTERY v2.0) |
 | **[Ants-Legion](https://github.com/Thrumanshow/Ants-Legion)** | Vinculación y trazabilidad narrativa ↔ artefactos (etapas idea → evidencia) |
 
 Quien implemente o cite LBH debe:
@@ -46,5 +46,5 @@ Para trazabilidad del ecosistema (entrevista, etapas, evidencia), ver [Ants-Legi
 
 **Atribución sugerida (spec + gobernanza):**
 LBH Protocol — technical specification: `LBH_SPEC_v2.0` (this repository; DOI 10.5281/zenodo.19177759).
-Reuse terms: Creative Commons Attribution 4.0 International (CC BY 4.0), with additional MESENTERY License v1.0 terms — https://github.com/HormigasAIS/lbh-spec
+Reuse terms: Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0), plus MESENTERY License v2.0 governance terms — https://github.com/HormigasAIS/lbh-spec
 Author: Cristhiam Leonardo Hernández Quiñonez (CLHQ) — HormigasAIS
